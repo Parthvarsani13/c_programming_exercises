@@ -103,3 +103,13 @@ void custom_arr(uint8_t *arr, size_t arr_size)
     return;
 }
 
+// rotate array by k position
+void rotate_arr(uint8_t *arr, size_t arr_size)
+{
+    if(arr == NULL)
+    {
+        return ;
+    }
+
+    
+}
