@@ -8,9 +8,10 @@ static inline bool rd_le16_safe(const uint8_t *buf, size_t len, size_t off, uint
         return false;
     if (off + 2 > len)
         return false; // safer form
-    *out = (uint16_t)buf[off] | ((uint16_t)buf[off + 1] << 8);
+    *out = ((uint16_t)buf[off] << 0) | ((uint16_t)buf[off + 1] << 8);
     return true;
 }
+
 bool wifi_fc_parse(const uint8_t *buf, size_t len,
                    uint8_t *type, uint8_t *subtype,
                    bool *to_ds, bool *from_ds, bool *retry)

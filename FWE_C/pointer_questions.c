@@ -22,7 +22,7 @@ typedef struct reg
     volatile uint32_t DR;
 } reg_map;
 
-#define PERIPHERAL ((reg_map *)BASE_ADDR)
+#define PERIPHERAL *((reg_map *)BASE_ADDR)
 
 void ennable_module(void)
 {
